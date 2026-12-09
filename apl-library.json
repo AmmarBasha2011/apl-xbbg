@@ -1,20 +1,20 @@
 {
-  "name": "xbbg",
-  "package": "xbbg",
-  "version": "1.0.0",
-  "title": "مكتبة xbbg — مكتبة xbbg للغة APL للغة APL",
-  "description": "مكتبة xbbg للغة APL. كلمات عربية للغة APL تلف حزمة xbbg.",
-  "entry": "xbbg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xbbg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xbbg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xbbg"
+ "name": "xbbg",
+ "package": "xbbg",
+ "version": "1.0.0",
+ "title": "مكتبة xbbg للغة APL",
+ "description": "مكتبة xbbg للغة APL. كلمات عربية للغة APL تلف حزمة xbbg.",
+ "entry": "xbbg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xbbg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xbbg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xbbg"
 }

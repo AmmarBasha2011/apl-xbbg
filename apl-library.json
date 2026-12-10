@@ -3,7 +3,7 @@
  "package": "xbbg",
  "version": "1.0.0",
  "title": "مكتبة xbbg للغة APL",
- "description": "مكتبة xbbg للغة APL. كلمات عربية للغة APL تلف حزمة xbbg.",
+ "description": "قراءة بيانات بلومبرغ عبر واجهتها بأسماء عربية: الحقول والرموز.",
  "entry": "xbbg_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
